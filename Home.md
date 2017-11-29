@@ -1,7 +1,4 @@
-Welcome to the PAC-Tool wiki!
+Welcome on PAC-TOOL Wiki
 
-![PAC-Tool](https://github.com/ckl67/PAC-Tool/blob/master/img/pac-tool-01.png)
+<img src="https://github.com/ckl67/PAC-Tool/blob/master/blob/img/pac-tool-01.png" width="400" >
 
-[[https://github.com/ckl67/PAC-Tool/blob/master/img/pac-tool-01.png|alt=octocat]]
-
-[[https://github.com/ckl67/PAC-Tool/blob/master/img/pac-tool-01.png|alt=PAC-TOOL]]
