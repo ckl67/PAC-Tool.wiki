@@ -1,4 +1,4 @@
 * [[Home|Home]]
-* [[Programmation|Program]]
+* [[Programmation Structure|Program Hierarchie]]
   * [[Les classes|Class]]
 
