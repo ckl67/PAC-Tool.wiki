@@ -1,19 +1,19 @@
-# Aide Mémoire
+ï»¿# Aide MÃ©moire
 
 ## Variable final
-La variable ne peut plus être modifiée après son initialisation, et doit obligatoirement être initialisée une fois (et une seule fois).
-Utile pour déclarer un Constante
+La variable ne peut plus Ãªtre modifiÃ©e aprÃ¨s son initialisation, et doit obligatoirement Ãªtre initialisÃ©e une fois (et une seule fois).
+Utile pour dÃ©clarer un Constante
 
 	private final int id_Density_Liquid = 3;
 
 
 ## Variable static
-Les variables d'instance sont des variables propres à un objet. 
-Il est possible de définir une variable de classe qui est partagée entre toutes les instances d'une même classe : **elle n'existe donc qu'une seule fois en mémoire.** 
-Une telle variable permet de stocker **une constante** ou **une valeur modifiée tour à tour** par 
+Les variables d'instance sont des variables propres Ã  un objet. 
+Il est possible de dÃ©finir une variable de classe qui est partagÃ©e entre toutes les instances d'une mÃªme classe : **elle n'existe donc qu'une seule fois en mÃ©moire.** 
+Une telle variable permet de stocker **une constante** ou **une valeur modifiÃ©e tour Ã  tour** par 
 les instances de la classe. 
-Elle se définit avec le mot clé static.
-En plus elle est accessible à travers <classe>.var
+Elle se dÃ©finit avec le mot clÃ© static.
+En plus elle est accessible Ã  travers <classe>.var
 
 	public class PhysicalConstants {
 	    public static final double AVOGADROS_NUMBER   = 6.02214199e23;
@@ -27,30 +27,31 @@ En plus elle est accessible à travers <classe>.var
 
 ## Principe
 
-Les différentes classes sont testées dans le package testing.pac  
-Chaque classe peut être logger à travers LogManager.getLogger  
-La configuration se faisant à travers : log4j2.xml
+Les diffÃ©rentes classes sont testÃ©es dans le package testing.pac  
+Chaque classe peut Ãªtre logger Ã  travers LogManager.getLogger  
+La configuration se faisant Ã  travers : log4j2.xml
 
 ## PAC
 
-Aperçu des différents éléments 
-<img src="https://github.com/ckl67/PAC-Tool/blob/master/blob/img/pac-01.png" width="400" >
+AperÃ§u des diffÃ©rents Ã©lÃ©ments 
 
-Cet oject représente tous les éléments de la PAC:
+![Help Builder Web Site](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/pac-01.png)
+
+Cet oject reprÃ©sente tous les Ã©lÃ©ments de la PAC:
 
 * Evaporator --> Evaporateur
 * Condenser --> Condensateur
 * Circulator --> Circulateur 
 * Compressor --> Compresseur
-* Dehydrator --> Déshydrateur
+* Dehydrator --> DÃ©shydrateur
 * ExpansionValve --> Valve d'expansion
-* HeatSrcDistrCircuit --> Circuit de Captage (Sol Extérieur) et distribution (Maison)
+* HeatSrcDistrCircuit --> Circuit de Captage (Sol ExtÃ©rieur) et distribution (Maison)
 
 Fluide
 * HeatTransferFluid --> Fluide Caloporteur de Captage et de distribution
 * Refrigerant -> Gar R22 ou R704 ou autre 
 
-Avec la classe PAC est en fait une classe qui peut êre constituée de plusieurs éléments
+Avec la classe PAC est en fait une classe qui peut Ãªre constituÃ©e de plusieurs Ã©lÃ©ments
 
 	List<Compressor>
 	List<Condenser> 

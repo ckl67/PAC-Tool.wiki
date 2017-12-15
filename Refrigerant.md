@@ -1,58 +1,57 @@
-# Class: Refrigerant
+ï»¿# Class: Refrigerant
 
-Cette objet représente l'object : fluide frigorigène, qui est défini par, un
-  * Nom 
-  * P: Pression == Pression Absolue
-  * T: Température
+Cette objet reprÃ©sente l'object : fluide frigorigÃ¨ne, qui est dÃ©fini par, un
+  * Name: Nom du gaz
+  * P: Pression correspond Ã  la "Pression Absolue"
+  * T: TempÃ©rature
   * H: L'Enthalpie
-
   
-Cette classe se base sur les classes liées à la Courbe de Saturation
+Cette classe se base sur les classes liÃ©es Ã  la Courbe de Saturation
   * PSat
   * TSat
   * HSat
   * SatCurve
-
-# Class: liées à la Courbe de Saturation
+  
+# Class: liÃ©es Ã  la Courbe de Saturation
 
 ## PSat 
 PSat : Object "Pression de la courbe de saturation"
 
-Et définit par 2 points
-    * Pression Gaz
-    * Pression Liquide
+Et dÃ©finit par 2 points
+  * Pression Gaz
+  * Pression Liquide
 
 ## TSat 
-TSat : Object "Température de la courbe de saturation"
+TSat : Object "TempÃ©rature de la courbe de saturation"
 
-Et définit par 2 points
-    * Température Gaz
-    * Température Liquide
+Et dÃ©finit par 2 points
+  * TempÃ©rature Gaz
+  * TempÃ©rature Liquide
     	
 ## HSat 
 HSat : Object "Enthalpie de la courbe de saturation"
 
-Et définit par 2 points
-    * Enthalpie Gaz
-    * Enthalpie Liquide
+Et dÃ©finit par 2 points
+  * Enthalpie Gaz
+  * Enthalpie Liquide
 
 ## SatCurve 
 
 ### Introduction
 
 SatCurve: Objet "Courbe de saturation"
-Cette courbe de saturation est lue à partir d'un fichier .txt
+Cette courbe de saturation est lue Ã  partir d'un fichier .txt
 
-### Méthodes
+### MÃ©thodes principale
 
-  * loadGasSaturationData(String fileNameGas) --> Charge les caractéristiques du Gaz à partir d'un fichier texte
-  * getPSatFromT(T) 		--> Retourne à partir de la température les 2 points de saturations de Pression 
-  * getTSatFromP(P) 		--> Retourne à partir de la pression les 2 points de saturations de Température
-  * getHSatFromT(T) 		--> Retourne  à partir de la température les 2 points de saturations d'Enthalpie
-  * getHSatFromP(P) 		--> Retourne  à partir de la pression les 2 points de saturations d'Enthalpie
+  * loadGasSaturationData(String fileNameGas) --> Charge les caractÃ©ristiques du Gaz Ã  partir d'un fichier texte
+  * getPSatFromT(T) 		--> Retourne Ã  partir de la tempÃ©rature les 2 points de saturations de Pression 
+  * getTSatFromP(P) 		--> Retourne Ã  partir de la pression les 2 points de saturations de TempÃ©rature
+  * getHSatFromT(T) 		--> Retourne  Ã  partir de la tempÃ©rature les 2 points de saturations d'Enthalpie
+  * getHSatFromP(P) 		--> Retourne  Ã  partir de la pression les 2 points de saturations d'Enthalpie
   * getIsobaricP(P, H)		--> Retourne sur l'Isobar la Pression 
-  * getIsobaricState(P, H)	--> Retourne sur l'Isobar l'état
-  * getIsobaricT(P, H)		--> Retourne sur l'Isobar la Température
+  * getIsobaricState(P, H)	--> Retourne sur l'Isobar l'Ã©tat
+  * getIsobaricT(P, H)		--> Retourne sur l'Isobar la TempÃ©rature
   * getIsoThermalP(T,H,P)	--> Retourne sur l'Isotherme la Pression
   * getIsoThermalState(T,H)	--> Retourne sur l'Isotherme l'Etat
     
@@ -61,9 +60,9 @@ Cette courbe de saturation est lue à partir d'un fichier .txt
   
 ### Fichier Texte de la courbe de saturation:
 
-#### Entête
+#### EntÃªte
 
-La format du fichier texte, *(donnant la caractéristique du Gaz)*, doit débuté comme suit:
+La format du fichier texte, *(donnant la caractÃ©ristique du Gaz)*, doit dÃ©butÃ© comme suit:
 
 	# Fields: 
 	#	Name:
@@ -72,24 +71,24 @@ La format du fichier texte, *(donnant la caractéristique du Gaz)*, doit débuté c
 	# Saturation Table
 	# http:....
 	# Temp.   Press       Press     Density  Density          Enthalpy           Entropy  Entropy
-	#  °C      kPa         kPa       kg/m3    kg/m3     kJ/kg   kJ/kg  kJ/kg    kJ/kg K  kJ/kg K
+	#  Â°C      kPa         kPa       kg/m3    kg/m3     kJ/kg   kJ/kg  kJ/kg    kJ/kg K  kJ/kg K
 	#        liquid        gas      liquid     gas      Liquid  latent  gas      liquid    gas
 
-#### Création du fichier à partir de .pdf
+#### CrÃ©ation du fichier Ã  partir de .pdf
 
-Règle à respecter lors le la création du fichier .txt
-Le principe consiste à récupérer les caractéristiques en .pdf des gaz, puis de convertir les données en fichier Excel
+RÃ¨gle Ã  respecter lors le la crÃ©ation du fichier .txt
+Le principe consiste Ã  rÃ©cupÃ©rer les caractÃ©ristiques en .pdf des gaz, puis de convertir les donnÃ©es en fichier Excel
 
-Pour découper fichier .pdf, afin de ne garder que la partie intéressante : http://www.pdfsam.org/
+Pour dÃ©couper fichier .pdf, afin de ne garder que la partie intÃ©ressante : http://www.pdfsam.org/
 
 Conversion .pdf en excel : http://pdftoxls.com/ 
 
 #### UTF8
 
-Il faut faire attention de sauvegarder en encodage "UTF-8", et NON en encodage "UTF-8-BOM", BOM (Byte Order Mark), se place en début du fichier à travers les caractères: "ï»¿"
+Il faut faire attention de sauvegarder en encodage "UTF-8", et NON en encodage "UTF-8-BOM", BOM (Byte Order Mark), se place en dÃ©but du fichier Ã  travers les caractÃ¨res: "Ã¯Â»Â¿"
 
 Pour info: *Java assumes the UTF8 don't have a BOM so if the BOM is present it won't be discarded and it will be seen as data.please remove it by enconding in UTF8 wihout BOM*
 
 Signe **(moins) - **:
-Lors de la copie, dans beaucoup de cas, le signe - (moins) est remplacé par le signe – *(caractères spécifiques â€“ = x96)*
-Il suffit de repasser en mode "ANSI" et de remplacer (– *(qui est un peu plus long en ANSI)*) en (-) puis de revenir en mode "UTF-8"  
+Lors de la copie, dans beaucoup de cas, le signe - (moins) est remplacÃ© par le signe â€“ *(caractÃ¨res spÃ©cifiques Ã¢â‚¬â€œ = x96)*
+Il suffit de repasser en mode "ANSI" et de remplacer (â€“ *(qui est un peu plus long en ANSI)*) en (-) puis de revenir en mode "UTF-8"  
