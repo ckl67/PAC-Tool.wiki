@@ -2,7 +2,7 @@
 
 Aperçu des différents éléments 
 
-![Help Builder Web Site](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/pac-01.png)
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/pac-01.png)
 
 Cet oject représente tous les éléments de la PAC:
 
@@ -14,9 +14,9 @@ Cet oject représente tous les éléments de la PAC:
 * ExpansionValve --> Valve d'expansion
 * HeatSrcDistrCircuit --> Circuit de Captage (Sol Extérieur) et distribution (Maison)
 
-Fluide
+Fluides
 * HeatTransferFluid --> Fluide Caloporteur de Captage et de distribution
-* Refrigerant -> Gar R22 ou R704 ou autre 
+* [[Réfrigérant|ClassRefrigerant]] -> Gar R22 ou R704 ou autre 
 
 Avec la classe PAC est en fait une classe qui peut êre constituée de plusieurs éléments
 
