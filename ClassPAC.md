@@ -2,7 +2,7 @@
 
 Aperçu des différents éléments 
 
-![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/pac-01.png)
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/pac-class-01.png)
 
 Cet oject représente tous les éléments de la PAC:
 
