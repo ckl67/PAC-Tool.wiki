@@ -15,12 +15,13 @@ les instances de la classe.
 Elle se définit avec le mot clé static.
 En plus elle est accessible à travers <classe>.var
 
+```java
 	public class PhysicalConstants {
 	    public static final double AVOGADROS_NUMBER   = 6.02214199e23;
 	}
 	...
 	double a = PhysicalConstants.AVOGADROS_NUMBER
-   
+```
     
 
 

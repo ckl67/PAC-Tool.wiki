@@ -44,7 +44,7 @@ Cette courbe de saturation est lue à partir d'un fichier .txt
 
 ### Méthodes principale
 
-  * loadGasSaturationData(String fileNameGas) --> Charge les caractéristiques du Gaz à partir d'un fichier texte
+  * loadRfgGasSaturationData(String fileNameGas) --> Charge les caractéristiques du Gaz à partir d'un fichier texte
   * getPSatFromT(T) 		--> Retourne à partir de la température les 2 points de saturations de Pression 
   * getTSatFromP(P) 		--> Retourne à partir de la pression les 2 points de saturations de Température
   * getHSatFromT(T) 		--> Retourne  à partir de la température les 2 points de saturations d'Enthalpie
