@@ -44,19 +44,19 @@ Cette courbe de saturation est lue à partir d'un fichier .txt
 
 ### Méthodes principale
 
-  * loadRfgGasSaturationData(String fileNameGas) --> Charge les caractéristiques du Gaz à partir d'un fichier texte
-  * getPSatFromT(T) 		--> Retourne à partir de la température les 2 points de saturations de Pression 
-  * getTSatFromP(P) 		--> Retourne à partir de la pression les 2 points de saturations de Température
-  * getHSatFromT(T) 		--> Retourne  à partir de la température les 2 points de saturations d'Enthalpie
-  * getHSatFromP(P) 		--> Retourne  à partir de la pression les 2 points de saturations d'Enthalpie
-  * getIsobaricP(P, H)		--> Retourne sur l'Isobar la Pression 
-  * getIsobaricState(P, H)	--> Retourne sur l'Isobar l'état
-  * getIsobaricT(P, H)		--> Retourne sur l'Isobar la Température
-  * getIsoThermalP(T,H,P)	--> Retourne sur l'Isotherme la Pression
-  * getIsoThermalState(T,H)	--> Retourne sur l'Isotherme l'Etat
+* loadRfgGasSaturationData(String fileNameGas) --> Charge les caractéristiques du Gaz à partir d'un fichier texte
+* getPSatFromT(T) 		--> Retourne à partir de la température les 2 points de saturations de Pression 
+* getTSatFromP(P) 		--> Retourne à partir de la pression les 2 points de saturations de Température
+* getHSatFromT(T) 		--> Retourne  à partir de la température les 2 points de saturations d'Enthalpie
+* getHSatFromP(P) 		--> Retourne  à partir de la pression les 2 points de saturations d'Enthalpie
+* getIsobaricP(P, H)		--> Retourne sur l'Isobar la Pression 
+* getIsobaricState(P, H)	--> Retourne sur l'Isobar l'état
+* getIsobaricT(P, H)		--> Retourne sur l'Isobar la Température
+* getIsoThermalP(T,H,P)	--> Retourne sur l'Isotherme la Pression
+* getIsoThermalState(T,H)	--> Retourne sur l'Isotherme l'Etat
     
-<img src="https://github.com/ckl67/PAC-Tool/blob/master/blob/img/SatCurve-01.png" width="400" >
-  
+
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/SatCurve-01.png)  
   
 ### Fichier Texte de la courbe de saturation:
 
