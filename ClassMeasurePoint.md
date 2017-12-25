@@ -1,9 +1,9 @@
 ﻿# Introduction
 
-Le "Point de mesure" **P(.)** représente la mesure effectuée par l'opérateur.
-Ce point peut correspondre à des températures, des pressions, ou autres relevées.  
-La particularité, est que ce point de mesure, peut influencer la valeur des autres points de mesures.
-Bien entendu, les Températures, Pressions, Enthalpie sont liées par rapport au réfrigérant utilisé.
+Le "Point de mesure" **P(.)** représente la mesure effectuée par l'opérateur.  
+Dans l'idéal, il devrait être possible de mesurer toutes les caractéristiques de ce point de mesure.  
+A savoir: Pression, Température, viscosité, Vitesse, Enthalpie,.. or malheureusement cela n'est pas possible.  
+Nous utiliserons donc des astuces pour arriver à notre fin, à savoir, utiliser les mesures des autres points, pour déterminer les caractéristiques qui ne peuvent pas être mesurées.
 
 ```text
     Par exemple:
@@ -12,8 +12,7 @@ Bien entendu, les Températures, Pressions, Enthalpie sont liées par rapport au
 Nous définissons ce point de Mesure défini par la classe *(objet)* 
 * MeasurePoint
 
-Par la suite, tous les points de mesures seront déclarés dans une Liste de "MeasurePoint"  
-* LMeasurePoints
+La méthode la plus importante sera celle qui affectera une nouvelle valeur, cette valeur pouvant influer tous les autres points de mesures.   
 
 # Classe : MeasurePoint
 
@@ -21,11 +20,11 @@ L'objet "MeasurePoint" représente un point de mesure, est et défini par
 
 * Le "Nom" du point de mesure P(.):     --> à choisir dans l'énumération: "EloMeasurePoint"
 * La valeur mesurée par l'opérateur     --> en Double
-* Le Satus de Sélection:                --> Si le Point à été sélectionné, calculé, déplacé, ... 
+* Le Satus de Sélection:                --> Si le Point à été sélectionné: manuellement, calculé, déplacé, complété... 
 * la conversion de la valeur mesurée en
-   * Pression --> Cette pression peut être différente de P0 ou PK
-   * Température
-   * Enthalpie
+   * Pression       --> Cette pression peut être différente de P0 ou PK
+   * Température    --> 
+   * Enthalpie      --> Détermier en fonction de la caractéristique du Gaz
    * P0PK: Indique la pression P0 ou PK    
    * ...
 
@@ -73,3 +72,11 @@ Elle est définie par un certain nombre de paramètres définis à travers :
 
 *(Exception à la règle par rapport au préfixe, ici nous utilisons "T" pour "Translation" )*
 Afin d'ouvrir le programme "PAC-Tool" à d'autres langues, la traduction ainsi que la description de tous ces points de Mesures, est faite dans le Package **"translation"**, à travers une énumération *(Liste valeur possible pour la traduction)*
+
+# Methode
+
+La méthode la plus importante consiste à déterminer les caractéristiques du point de mesure, ce qui va influencer le calcul du COP.  
+On peut considérer que la méthode de PAC-TOOL la plus importante est celle-ci !
+
+[Diagramme ](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/ThermodynamicTeaching/Ressource-Le-Diagramme-Enthalpique.pdf)
+
