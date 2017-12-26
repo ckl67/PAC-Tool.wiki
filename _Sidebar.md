@@ -1,5 +1,5 @@
 ﻿1. [[Installation et Outils|InstallTools]]
-1. [[Introduction au Java | JavaIntro]]
+1. [[Introduction au Java | JavaHelp]]
    1. [[Quelques règles pour les Classes Java |ClassRules]]
 1. [[Utilisation de Git |GitHelp]]
 1. Les classes
