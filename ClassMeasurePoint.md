@@ -7,12 +7,10 @@ Nous utiliserons donc des astuces pour arriver à notre fin, à savoir, utiliser
 
 ```text
     Par exemple:
-    la température de P5, peut être liée à la pression de P2, et l'Enthalpie de H3` 
+    la température de Pi, peut être liée à la pression de Pj, et l'Enthalpie de Hk` 
 ```
-Nous définissons ce point de Mesure défini par la classe *(objet)* 
+Nous définissons ce point de Mesure à travers la classe *(objet)* 
 * MeasurePoint
-
-La méthode la plus importante sera celle qui affectera une nouvelle valeur, cette valeur pouvant influer tous les autres points de mesures.   
 
 # Classe : MeasurePoint
 
@@ -20,13 +18,23 @@ L'objet "MeasurePoint" représente un point de mesure, est et défini par
 
 * Le "Nom" du point de mesure P(.):     --> à choisir dans l'énumération: "EloMeasurePoint"
 * La valeur mesurée par l'opérateur     --> en Double
-* Le Satus de Sélection:                --> Si le Point à été sélectionné: manuellement, calculé, déplacé, complété... 
-* la conversion de la valeur mesurée en
-   * Pression       --> Cette pression peut être différente de P0 ou PK
-   * Température    --> 
-   * Enthalpie      --> Détermier en fonction de la caractéristique du Gaz
-   * P0PK: Indique la pression P0 ou PK    
-   * ...
+* Le status de Sélection:               --> Fait référence à la figure de sélection (voir si dessous ) savoir si le Point a été: 
+    * non sélectionné 
+    * sélectionné
+    * ....
+* Completed                             --> Fait référence au calcul effectué, et indique si l'opération pour déterminer les caractéristiques de fluide, est :
+    * Calculé complètement 
+    * Calculé partiellement, 
+    * ou pas du tout déterminé
+    * ...
+* Pression       --> Pression du fluide, Cette pression peut être différente de P0 ou PK
+* Température    --> Température
+* Enthalpie      --> Déterminer en fonction de la caractéristique du Gaz
+
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/MeasurePoints01.png)
+
+***Attention: Il ne faut pas confondre les points de mesure, avec les Pressions P0 et PH ***
+**Dans le code, on utilisera PR0 et PRK, pour PRession ou Pression Référence **
 
 # Enumérations
 
@@ -42,7 +50,7 @@ Dans les méthodes, nous utiliserons le terme "objet" pour récupérer une infor
 
 L'énumération des Points de Mesures est basée sur les différents points de mesure
 
-![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/MeasurePoints.png)
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/MeasurePoints01.png)
 
 * P1 --> Température du gaz BP après surchauffe interne et avant compression
 * P2 --> Température du gaz HP en fin de compression *(Cloche du compresseur)*
@@ -67,7 +75,23 @@ Elle est définie par un certain nombre de paramètres définis à travers :
 	private String unity;                       --> Unité du point de mesure
 	private String group;                       --> Groupe de mesure
 ```
+## EloMeasurePointSelection
 
+Fait référence à la figure de sélection (voir si dessous ) savoir si le Point a été: 
+
+    * non sélectionné 
+    * sélectionné
+    * ....
+
+## EloMeasureCompleted
+
+Fait référence au calcul effectué, et indique si l'opération pour déterminer les caractéristiques de fluide, est :
+
+    * Calculé complètement 
+    * Calculé partiellement, 
+    * ou pas du tout déterminé
+    * ...
+    * 
 ## TMeasureObject
 
 *(Exception à la règle par rapport au préfixe, ici nous utilisons "T" pour "Translation" )*
@@ -76,7 +100,11 @@ Afin d'ouvrir le programme "PAC-Tool" à d'autres langues, la traduction ainsi q
 # Methode
 
 La méthode la plus importante consiste à déterminer les caractéristiques du point de mesure, ce qui va influencer le calcul du COP.  
-On peut considérer que la méthode de PAC-TOOL la plus importante est celle-ci !
+On peut considérer que c'est la méthode de PAC-TOOL la plus importante !
 
-[Diagramme ](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/ThermodynamicTeaching/Ressource-Le-Diagramme-Enthalpique.pdf)
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/MeasurePoints01.png)
+
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/MeasurePoints02.jpg)
+
+[Principe sur le diagramme Enthalpique](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/ThermodynamicTeaching/Ressource-Le-Diagramme-Enthalpique.pdf)
 
