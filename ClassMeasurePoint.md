@@ -7,7 +7,7 @@ Nous utiliserons donc des astuces pour arriver à notre fin, à savoir, utiliser
 
 ```text
     Par exemple:
-    la température de Pi, peut être liée à la pression de Pj, et l'Enthalpie de Hk` 
+    la température de Pi, peut être liée à la pression de Pj, et l'Enthalpie de Pk` 
 ```
 Nous définissons ce point de Mesure à travers la classe *(objet)* 
 * MeasurePoint
@@ -18,15 +18,13 @@ L'objet "MeasurePoint" représente un point de mesure, est et défini par
 
 * Le "Nom" du point de mesure P(.):     --> à choisir dans l'énumération: "EloMeasurePoint"
 * La valeur mesurée par l'opérateur     --> en Double
-* Le status de Sélection:               --> Fait référence à la figure de sélection (voir si dessous ) savoir si le Point a été: 
+* Le status de Sélection:               --> Fait référence à la figure de sélection *(voir si dessous)* et permet de savoir si le Point a été sélectionné ou non. Cela permet de savoir si pour la détermination des caractéristiques des autres points, ce point peut être considéré. *("Sélectionner veut aussi dire qu'un valeur a été entrée")* 
     * non sélectionné 
     * sélectionné
-    * ....
-* Completed                             --> Fait référence au calcul effectué, et indique si l'opération pour déterminer les caractéristiques de fluide, est :
-    * Calculé complètement 
-    * Calculé partiellement, 
+* Completed (PAS UTILISE POUR L'INSTANT) --> Fait référence au calcul effectué, et indique si l'opération pour déterminer les caractéristiques du point, est :
+    * Complète 
+    * Partielle, 
     * ou pas du tout déterminé
-    * ...
 * Pression       --> Pression du fluide, Cette pression peut être différente de P0 ou PK
 * Température    --> Température
 * Enthalpie      --> Déterminer en fonction de la caractéristique du Gaz
@@ -81,7 +79,6 @@ Fait référence à la figure de sélection (voir si dessous ) savoir si le Poin
 
     * non sélectionné 
     * sélectionné
-    * ....
 
 ## EloMeasureCompleted
 

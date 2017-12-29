@@ -27,7 +27,7 @@ TSat : Object "Température de la courbe de saturation"
 Et définit par 2 points
   * Température Gaz
   * Température Liquide
-    	
+
 ## HSat 
 HSat : Object "Enthalpie de la courbe de saturation"
 
@@ -45,14 +45,14 @@ Cette courbe de saturation est lue à partir d'un fichier .txt
 ### Méthodes principale
 
 * loadRfgGasSaturationData(String fileNameGas) --> Charge les caractéristiques du Gaz à partir d'un fichier texte
-* getPSatFromT(T) 		--> Retourne à partir de la température les 2 points de saturations de Pression 
-* getTSatFromP(P) 		--> Retourne à partir de la pression les 2 points de saturations de Température
-* getHSatFromT(T) 		--> Retourne  à partir de la température les 2 points de saturations d'Enthalpie
-* getHSatFromP(P) 		--> Retourne  à partir de la pression les 2 points de saturations d'Enthalpie
+* getPSatFromT(T) 		    --> Retourne à partir de la température les 2 points de saturations de Pression 
+* getTSatFromP(P) 		    --> Retourne à partir de la pression les 2 points de saturations de Température
+* getHSatFromT(T) 		    --> Retourne  à partir de la température les 2 points de saturations d'Enthalpie
+* getHSatFromP(P) 		    --> Retourne  à partir de la pression les 2 points de saturations d'Enthalpie
 * getIsobaricP(P, H)		--> Retourne sur l'Isobar la Pression 
 * getIsobaricState(P, H)	--> Retourne sur l'Isobar l'état
 * getIsobaricT(P, H)		--> Retourne sur l'Isobar la Température
-* getIsoThermalP(T,H,P)	--> Retourne sur l'Isotherme la Pression
+* getIsoThermalP(T,H)	    --> Retourne sur l'Isotherme la Pression
 * getIsoThermalState(T,H)	--> Retourne sur l'Isotherme l'Etat
     
 
