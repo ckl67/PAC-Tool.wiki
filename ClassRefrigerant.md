@@ -44,19 +44,52 @@ Cette courbe de saturation est lue à partir d'un fichier .txt
 
 ### Méthodes principale
 
+#### Points de saturation
+
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/SatCurve-01.png)  
+
 * loadRfgGasSaturationData(String fileNameGas) --> Charge les caractéristiques du Gaz à partir d'un fichier texte
 * getPSatFromT(T) 		    --> Retourne à partir de la température les 2 points de saturations de Pression 
 * getTSatFromP(P) 		    --> Retourne à partir de la pression les 2 points de saturations de Température
 * getHSatFromT(T) 		    --> Retourne  à partir de la température les 2 points de saturations d'Enthalpie
 * getHSatFromP(P) 		    --> Retourne  à partir de la pression les 2 points de saturations d'Enthalpie
-* getIsobaricP(P, H)		--> Retourne sur l'Isobar la Pression 
-* getIsobaricState(P, H)	--> Retourne sur l'Isobar l'état
-* getIsobaricT(P, H)		--> Retourne sur l'Isobar la Température
+
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/SatCurve-011.png)  
+
+* getTSatFromHLiquid(double H)    --> Retourne la température à partir de l'Enthalpie
+* getPSatFromHLiquid(double H)    --> Retourne la Pression à partir de l'Enthalpie
+
+#### Isobar
+
+* getIsobaricP(P, H)		--> Retourne Pression sur l'Isobar
+* getIsobaricH(P, T)		--> Retourne Enthalpie sur l'Isobar  
+   * La difficulté ici est que l'Enthalpie peut être retournée en zone *(cas du R22)* ou par valeur *(cas du R407)*
+   * Nous définissons pour cela une nouvelle classe que nous appelons HIsobaric, définie comme suit:
+```` Java
+            int zone            
+                // zone = 1 ==> HSat [HLiquid, HGas] has to be considered
+                // zone = 0 ==> H has to be considered
+            double h
+            HSat HSat
+````
+ATTENTION NOUS UTILISONS UN UN PARAMETRE POUR LA PRECISION !!
+
+* getIsobaricT(P, H)		--> Retourne Température sur l'Isobar 
+* getIsobaricState(P, H)	--> Retourne l'état sur l'Isobar
+
+R407
+![PAC2](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/SatCurve-02.png)  
+
+R22 
+![PAC2](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/SatCurve-03.png)  
+
+
+#### IsoTherme
+
 * getIsoThermalP(T,H)	    --> Retourne sur l'Isotherme la Pression
 * getIsoThermalState(T,H)	--> Retourne sur l'Isotherme l'Etat
     
 
-![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/SatCurve-01.png)  
   
 ### Fichier Texte de la courbe de saturation:
 

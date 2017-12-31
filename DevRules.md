@@ -8,7 +8,11 @@
 ## Log
 
 Le niveau de journalisation doit être configuré dans le fichier: /pac-tool/src/log4j2.xml
+### Régle 
 
+``` Java
+logger.error("(getTSatFromHLiquid):: Out of range ");
+```
 ### Configuration des Logger 
 Un LoggerConfig est configuré à l'aide de l'élément logger.
 L'élément logger doit avoir un attribut de nom spécifié, aura généralement un attribut de niveau spécifié
