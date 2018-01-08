@@ -1,17 +1,59 @@
 ﻿# Class: Refrigerant
 
+## Introduction 
+
 Cette objet représente l'object : fluide frigorigène, qui est défini par, un
-  * Name: Nom du gaz
+  * Nom du gaz
   * P: Pression correspond à la "Pression Absolue"
   * T: Température
   * H: L'Enthalpie
+*Ainsi que définit les caractéristiques retenues pour la modélisation de la courbe Isotherme*
+  * isothermCoef
+  * isothemrExp
   
+
 Cette classe se base sur les classes liées à la Courbe de Saturation
   * PSat
   * TSat
   * HSat
   * SatCurve
-  
+
+## Méthodes 
+
+### Isobar
+
+* getIsobaricP(P, H)		--> Retourne Pression sur l'Isobar
+* getIsobaricState(P, H)	--> Retourne l'état sur l'Isobar
+
+### IsoTherm
+
+La fonction *(courbe)* Isotherme suit l'isotherme, et va renvoyer la pression en fonction de l'enthalpie  
+Cette fonction est de la forme
+
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/Funct_Isotherm01.png)  
+
+```txt
+     PIsotherm(H)=  -( (H-Ha)/c )^n + Pa;  
+    avec
+        c = coefIsotherm
+        n = expIsotherm
+```     
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/Funct_Isotherm02.png)  
+
+* getP_IsothermFromH == PIsotherm(H)    --> renvoie la pression en fonction de H en suivant l'isotherme
+* getHGasInterIsobarIsotherm(PRef,T)    --> c'est l'intersection entre l'isotherme avec l'isobar 
+
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/Funct_Isotherm03.png)  
+
+La solution de l'équation **PIsotherm(H) = PRef** étant
+
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/Funct_Isotherm04.png)  
+
+```txt
+    H = c * (Pa-PRef)^(1/n) + Ha
+
+```     
+
 # Class: liées à la Courbe de Saturation
 
 ## PSat 
@@ -54,43 +96,11 @@ Cette courbe de saturation est lue à partir d'un fichier .txt
 * getHSatFromT(T) 		    --> Retourne  à partir de la température les 2 points de saturations d'Enthalpie
 * getHSatFromP(P) 		    --> Retourne  à partir de la pression les 2 points de saturations d'Enthalpie
 
-![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/SatCurve-011.png)  
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/SatCurve-02.png)  
 
-* getTSatFromHLiquid(double H)    --> Retourne la température à partir de l'Enthalpie
-* getPSatFromHLiquid(double H)    --> Retourne la Pression à partir de l'Enthalpie
-
-#### Isobar
-
-* getIsobaricP(P, H)		--> Retourne Pression sur l'Isobar
-* getIsobaricH(P, T)		--> Retourne Enthalpie sur l'Isobar  
-   * La difficulté ici est que l'Enthalpie peut être retournée en zone *(cas du R22)* ou par valeur *(cas du R407)*
-   * Nous définissons pour cela une nouvelle classe que nous appelons HIsobaric, définie comme suit:
-```` Java
-            int zone            
-                // zone = 1 ==> HSat [HLiquid, HGas] has to be considered
-                // zone = 0 ==> H has to be considered
-            double h
-            HSat HSat
-````
-ATTENTION NOUS UTILISONS UN UN PARAMETRE POUR LA PRECISION !!
-
-* getIsobaricT(P, H)		--> Retourne Température sur l'Isobar 
-* getIsobaricState(P, H)	--> Retourne l'état sur l'Isobar
-
-R407
-![PAC2](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/SatCurve-02.png)  
-
-R22 
-![PAC2](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/SatCurve-03.png)  
+* getTSatLiquidFromH(H)    --> Retourne la température à partir de l'Enthalpie
 
 
-#### IsoTherme
-
-* getIsoThermalP(T,H)	    --> Retourne sur l'Isotherme la Pression
-* getIsoThermalState(T,H)	--> Retourne sur l'Isotherme l'Etat
-    
-
-  
 ### Fichier Texte de la courbe de saturation:
 
 #### Entête
