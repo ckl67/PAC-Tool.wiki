@@ -21,10 +21,6 @@ L'objet "MeasurePoint" représente un point de mesure, est et défini par
 * Le status de Sélection:               --> Fait référence à la figure de sélection *(voir si dessous)* et permet de savoir si le Point a été sélectionné ou non. Cela permet de savoir si pour la détermination des caractéristiques des autres points, ce point peut être considéré. *("Sélectionner veut aussi dire qu'un valeur a été entrée")* 
     * non sélectionné 
     * sélectionné
-* Completed (PAS UTILISE POUR L'INSTANT) --> Fait référence au calcul effectué, et indique si l'opération pour déterminer les caractéristiques du point, est :
-    * Complète 
-    * Partielle, 
-    * ou pas du tout déterminé
 * Pression       --> Pression du fluide, Cette pression peut être différente de P0 ou PK
 * Température    --> Température
 * Enthalpie      --> Déterminer en fonction de la caractéristique du Gaz
@@ -80,21 +76,37 @@ Fait référence à la figure de sélection (voir si dessous ) savoir si le Poin
     * non sélectionné 
     * sélectionné
 
-## EloMeasureCompleted
 
-Fait référence au calcul effectué, et indique si l'opération pour déterminer les caractéristiques de fluide, est :
-
-    * Calculé complètement 
-    * Calculé partiellement, 
-    * ou pas du tout déterminé
-    * ...
-    * 
 ## TMeasureObject
 
 *(Exception à la règle par rapport au préfixe, ici nous utilisons "T" pour "Translation" )*
 Afin d'ouvrir le programme "PAC-Tool" à d'autres langues, la traduction ainsi que la description de tous ces points de Mesures, est faite dans le Package **"translation"**, à travers une énumération *(Liste valeur possible pour la traduction)*
 
-# Methode
+# Methodes
+
+## Astuces PR0 et PRK
+Petite astuce.
+Pour récupérer un point de mesure à partir de la liste nous utilisons l'index de l'énumération
+```java
+     // Exemple pour le point de mesure P1
+        MeasurePoint mp1 = lMeasurePoints.get(EloMeasurePoint.P1.id());
+```
+
+Pour rester dans la même optique, pour récupérer le point de mesure PR0 ou PRK, nous utilisons un index fabriqué qui est _PR0id ou _PRKid
+```java
+     // Exemple pour le point de mesure PR0
+        MeasurePoint mpPR0 = lMeasurePoints.get(EloMeasurePoint._PR0id);
+```
+
+## Méthode
+
+* getMP_P0PK ( List<MeasurePoint> lMeasurePoints) : Renvoie PR0 ou PRK en fonction de n'importe quel point !
+   * Les informations seront lues à partir du groupe d'EloMeasurePoint
+     Exemple:   
+     P1 appartient à GROUP_BP  
+     Donc la fonction retournera PR0, mais seulement si PR0 a été calculé  
+     sinon -1;
+
 
 La méthode la plus importante consiste à déterminer les caractéristiques du point de mesure, ce qui va influencer le calcul du COP.  
 On peut considérer que c'est la méthode de PAC-TOOL la plus importante !
