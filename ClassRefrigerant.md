@@ -6,11 +6,7 @@ Cette objet représente l'object : fluide frigorigène, qui est défini par, un
   * Nom du gaz
   * P: Pression correspond à la "Pression Absolue"
   * T: Température
-  * H: L'Enthalpie
-*Ainsi que définit les caractéristiques retenues pour la modélisation de la courbe Isotherme*
-  * isothermCoef
-  * isothemrExp
-  
+  * H: L'Enthalpie  
 
 Cette classe se base sur les classes liées à la Courbe de Saturation
   * PSat
@@ -22,25 +18,67 @@ Cette classe se base sur les classes liées à la Courbe de Saturation
 
 ### Isobar
 
-* getIsobaricP(P, H)		--> Retourne Pression sur l'Isobar
+* getIsobaricP(P, H)		--> Retourne Pression sur l'Isobar *(En fait toujours P !)*
 * getIsobaricState(P, H)	--> Retourne l'état sur l'Isobar
+   * soit : Liquid , Liquid + Gas , Gas 
 
 ### IsoTherm
 
-La fonction *(courbe)* Isotherme suit l'isotherme, et va renvoyer la pression en fonction de l'enthalpie  
-Cette fonction est de la forme
+#### getPIsotherm
+
+La fonction: getPIsotherm suit l'isotherme, et va renvoyer la pression en fonction de l'enthalpie  
+
+* getPIsotherm == P_Isotherm(H,T)        --> renvoie la pression en fonction de H en suivant l'isotherme de T
+* getPIsotherm == P_Isotherm(H,T,P)      --> renvoie la pression en fonction de H en suivant l'isotherme de T
+                                            dans le cas ou H < HSatliquide, la valeur de P prendra P !
+
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/Funct_Isotherm05.png)  
+
+Cette fonction pour **H> HSatGaz** est de la forme
 
 ![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/Funct_Isotherm01.png)  
 
+Pour une question de simplification, nous pendrons n = 4, et nous déterminerons c en fonction des caractéristiques du gaz !
+
 ```txt
-     PIsotherm(H)=  -( (H-Ha)/c )^n + Pa;  
+     fct =  -( 1/c * (H-Ha) )^4 + Pa;  
     avec
-        c = coefIsotherm
-        n = expIsotherm
+        c = fct(Pa,Ha,P0,H0)
+        Pa et Ha : fct(Tisoth = température de l'Isotherme)
+        P0 = référence généralement pris à 0,5 bar 
+        H0 = fct(T) abscisse 
 ```     
+
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/Funct_Isotherm06.png)  
+
+```txt
+     c =  (H0-Ha)/ (Pa-P0 )^(1/4);  
+    avec
+        Pa et Ha : fct(Tiosth = température de l'Isotherme)
+        P0, H0 seront déduit des valeurs lus dans le tableau contenant les caractéristiques du Gaz (fichier texte)
+```     
+Principe de Calcul de P0 et H0;
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/Funct_Isotherm07.png)  
+
+```txt
+    H0(T) = H0_Delta * (T-T0_Ref)/T0_Delta + H0_Ref
+```     
+
+
+C'est information seront récupérées dans le fichier .txt de référence au Gaz !
+
+	#   IsoTherm_P0_Ref
+	#   IsoTherm_T0_Ref
+	#   IsoTherm_T0_Delta
+	#   IsoTherm_H0_Ref
+	#   IsoTherm_H0_Delta
+
+#### getHGasInterIsobarIsotherm
+
+Intersection entre l'isotherme avec l'isobar 
+
 ![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/Funct_Isotherm02.png)  
 
-* getP_IsothermFromH == PIsotherm(H)    --> renvoie la pression en fonction de H en suivant l'isotherme
 * getHGasInterIsobarIsotherm(PRef,T)    --> c'est l'intersection entre l'isotherme avec l'isobar 
 
 ![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/Funct_Isotherm03.png)  
@@ -110,6 +148,11 @@ La format du fichier texte, *(donnant la caractéristique du Gaz)*, doit début�
 	# Fields: 
 	#	Name:
 	#	Unity P:kPa or bar  
+	#   IsoTherm_P0_Ref
+	#   IsoTherm_T0_Ref
+	#   IsoTherm_T0_Delta
+	#   IsoTherm_H0_Ref
+	#   IsoTherm_H0_Delta
 	#	--> Must be present !!!
 	# Saturation Table
 	# http:....
