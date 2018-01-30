@@ -4,15 +4,25 @@ Le Résultat de mesure, une combinaison mathématique des différents points de 
 Il est défini par l'object (1 seul)
 * MeasureResult
 
-Par la suite, tous les résultats de mesures seront déclarés dans une Liste de "MeasureResult"  
-* LMeasureResults
-
 # Classe : MeasureResult
 
 L'objet "MeasureResult" représente un point de mesure, est et défini par
 
 * Le "Nom" du résultat de mesure :     --> à choisir dans l'énumération: "EloMeasureResult"
 * La valeur Calculée                   --> en Double
+
+# Métodes
+
+```java
+	public MeasureResult (EloMeasureResult vmRObject, List<MeasurePoint> vmeasurePointL, Pac vPac) {
+```
+
+Cette méthode va mettre à jour le résultat d'une mesure, en fonction des mesures effectuées
+
+```java
+    MeasureResult mrT2_T1 = new MeasureResult(T2_T1,lMeasurePoints,pac);
+	double vmrT2_T1 =  mrT2_T1.getValue();
+```
 
 # Enumérations
 
@@ -40,7 +50,10 @@ L'énumération des Points de Mesures est basée sur les différents points de m
 * T8-T7 --> Surchauffe
 * H2-H1 --> Travail du Compresseur H2-H1
 * H2-H5 --> Puissance Calorifique
-* COP   --> COP froid
+* COP COLD   --> COP froid
+* COP HOT   --> COP CHaud
+* COP   --> COP
+* 
 
 
 ## TMeasureObject

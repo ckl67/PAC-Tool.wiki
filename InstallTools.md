@@ -39,22 +39,20 @@ Afin de créer l'espace de travail sur votre PC, et obtenir une copie du dépôt
 * Pour la configuration du **clone**, il faudra choisir le répertoire : <u>\Users\<votre compte windows>\workspace</u>
 
 # Eclipse: Environnement de développement intégré
-[Eclipse IDE](https://www.eclipse.org/downloads/eclipse-packages/) *(Integrated Development Environment)* for Java Developers
-* Version minimale: Oxygene Release
-* Choisir: Eclipse Installer
-* Lors de l'installation choisir: Eclipse IDE for Java Developers
-* Une fois installer, faire pointer sur le répertoire : <u>\Users\<votre compte windows>\workspace</u>
+[Eclipse IDE](https://www.eclipse.org/downloads/eclipse-packages/) *(Integrated Development Environment)*   
+Installer: 
+* Try the Eclipse Installer
+
+Puis lors de l'installation choisir:
+* for Java Developers IDE for Java EE Developers.
+   * Une fois installer, faire pointer sur le répertoire : <u>\Users\<votre compte windows>\workspace</u>
+
+Cette version: "Eclipse IDE for Java EE Developers" est recommandée part rapport à la version "Eclipse IDE for Java Developers" parce qu'elle intégre un éditeur HTML digne de son nom.
 
 ## Add-ons intégrés à Eclipse (IDE)
 ### WindowBuilder
 Permet de créer des interface graphique  
 Sous Eclipse, à travers Help/Marketplace installer : **WindowBuilder**   
-
-### Editeur HTML
-Editeur HTML, *(non wysiwyg)*  
-Sous Eclipse, à travers Help/Marketplace installer : **HTML Editor WPT**  
-A l'installation, il pourrait y avoir un conflit avec XML, dans ce cas je vous conseille de choisir : "Keep My installation the same"  
-*(Pour l'instant je n'ai pas réussi à trouver un éditeur HTML wysiwyg)*
 
 ### Langage de modélisation unifié (UML)
 Unified Modeling Language (UML) permet de voir l'arborescence des classes  
@@ -81,7 +79,6 @@ Cette opération est nécessaire que dans le cas d'une mise à jour de json-simp
 
 # Éditeur Markdown
 Markdown est un langage de balisage. Son but est d'offrir une syntaxe facile à lire et à écrire. Il y a un éditeur qui est intégrée à Eclipse, mais je préfère l'édituer [Markdown Monster](https://markdownmonster.west-wind.com/) 
-
 
 
 # Fuite mémoire
