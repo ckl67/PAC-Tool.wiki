@@ -18,8 +18,8 @@ Cette classe se base sur les classes liées à la Courbe de Saturation
 
 ### Isobar
 
-* getIsobaricP(P, H)		--> Retourne Pression sur l'Isobar *(En fait toujours P !)*
-* getIsobaricState(P, H)	--> Retourne l'état sur l'Isobar
+* getIsobaricP(P, H)		--> Retourne la Pression sur l'Isobar en fonction de H *(En fait toujours P !)*
+* getIsobaricState(P, H)	--> Retourne l'état sur l'Isobar en fonction de H 
    * soit : Liquid , Liquid + Gas , Gas 
 
 ### IsoTherm
@@ -136,7 +136,8 @@ Cette courbe de saturation est lue à partir d'un fichier .txt
 
 ![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/SatCurve-02.png)  
 
-* getTSatLiquidFromH(H)    --> Retourne la température à partir de l'Enthalpie
+* getT_SatCurve_FromH(H,P)    --> Retourne la température à partir de l'Enthalpie
+* getP_SatCurve_FromH(H,P)    --> Retourne la pression à partir de l'Enthalpie
 
 
 ### Fichier Texte de la courbe de saturation:
