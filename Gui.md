@@ -1,8 +1,8 @@
 # GUI
 
-Nous donnons la démarche pour créer l'Interface utilisateur
+Nous donnons ici la démarche pour créer l'Interface utilisateur
 
-# Panel Draw 
+# Elements graphiques 
 
 ## ElDraw
 
@@ -30,25 +30,65 @@ EnthalpyElDraw correspond à l'objet à dessiner sur la figure enthalpie.
 Pour limiter le choix, nous définissons une classe d'énumération EloEnthalpyElDraw  
 
 L'intérêt de cet objet est de rassembler sous un même objet toutes les caractéristiques de l'élément à dessiner.  
-Attention, nous faisons ici que de préparer l'objet à dessiner  
-Au niveau du panel, une fonction qui sera appeler en boucle décortiquera toutes ces informations, et appeler  
-
-```java
-g2.draw
-```
 
 L'objet EnthalpyElDraw est défini par
   * enthElDrawObject            --> Élément à dessiner à choisir parmi EnthalpyElDraw
-  * list<ElDraw>                --> L'élément à dessiner peut être constituer de plusieurs éléments de base : ElDraw
+  * list<ElDraw>                --> L'élément à dessiner, peut être constituer de plusieurs éléments de base : ElDraw
   * movable                     --> Est-ce que l'élément est déplaçable
+  * visible                     --> Est-ce que l'élément est visible
   * textDisplay                 --> Texte à afficher
   * textDisplayPositionAbove    --> Texte à afficher au dessus de l'élément 
-
 
 ## Liste d'EnthalpyElDraw
 
 EnthalpyElDraw défini ***"un"*** seul objet à dessiner au niveau du diagramme Enthalpique
 Nous définissions une liste d'objets à dessiner.
+
+# Conception du composant graphique
+ 
+## JPanel
+
+Le composant graphique sera créé par héritage de la classe Swing JPanel.  
+La méthode de base pour créer un composant graphique est de s'appuyer sur celui qui s'en rapproche le plus dans la bibliothèque de composants Swing, et de surcharger sa méthode paintComponent().  
+L'interaction avec la souris est ajoutée au composant JPanel en ajoutant des listeners: MouseListener, MouseWheelListener et MouseMotionListener
+
+## Conversion coordonnées réelles - coordonnées locales
+
+Toute la conversion est détaillée dans le fichier [Power Point](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/GUI/conversion.pptx)  
+
+### Choix d'implémentation
+
+La méthode paintComponent permet une facilité de faire des translations et rotations.  
+
+```java
+    g2.translate(getWidth()/2,getHeight()/2);
+	g2.scale(zoomx, -zoomy);
+```
+	
+Ces opérations permettent de passer du repère absolu (H,P) au repère relatif (x,y), et donc de travailler directement avec les valeurs H et P sans se soucier des conversions.  
+Nous n'utiliserons pas cette méthode pour plusieurs raisons
+  * affichage de texte directement en coordonnées (x,y)
+  * conversion de (x,y) <--> (H,P) mieux maîtrisée
+  * surcharge de conversion liée au transformation affine 
+  * P suit un progression en Log, 
+
+En d'autres termes, nous évitons les artefacts qui risquent de complexifier et ralentir l'affichage comme par exemple. 
+
+```java
+    Font fontReal = font.deriveFont(AffineTransform.getScaleInstance(1/zoomx, -1/zoomy));
+```
+
+### Conversion
+
+Nous travaillons donc directement avec les positions (x,y) = entier
+La fonction première de la classe EnthalpyPanel est d'afficher à l'écran 
+  * la courbe d'Enthalpie, 
+  * les points de mesures, 
+  * les repères mesurés.
+
+Pour cela, il est nécessaire de faire une conversion entre les coordonnées réelles  (H,P), vers les coordonnées de la zone d'affichage sur l'écran (ou « locales ») (x,y) , et réciproquement.  
+Il faut aussi noter que tout déplacement de la courbe (offset) et zoom, va faire appel à la méthode paintComponent(), et donc de redessiner complètement la figure.
+
 
 # Autres
 

@@ -18,7 +18,10 @@ Cette classe se base sur les classes liées à la Courbe de Saturation
 
 ### Isobar
 
+La fonction: get..Isobaric suit l'isobar en fonction de l'enthalpie  
+
 * getIsobaricP(P, H)		--> Retourne la Pression sur l'Isobar en fonction de H *(En fait toujours P !)*
+* getIsobaricT(P,H)         --> Retourne la Température de l'Isobar en fonction de H
 * getIsobaricState(P, H)	--> Retourne l'état sur l'Isobar en fonction de H 
    * soit : Liquid , Liquid + Gas , Gas 
 
@@ -26,11 +29,12 @@ Cette classe se base sur les classes liées à la Courbe de Saturation
 
 #### getPIsotherm
 
-La fonction: getPIsotherm suit l'isotherme, et va renvoyer la pression en fonction de l'enthalpie  
+La fonction: get..Isotherm suit l'isotherme en fonction de l'enthalpie  
 
-* getPIsotherm == P_Isotherm(H,T)        --> renvoie la pression en fonction de H en suivant l'isotherme de T
-* getPIsotherm == P_Isotherm(H,T,P)      --> renvoie la pression en fonction de H en suivant l'isotherme de T
-                                            dans le cas ou H < HSatliquide, la valeur de P prendra P !
+* getHIsotherm(H,T)     --> renvoie l'enthalpie en fonction de H en suivant l'isotherme de T
+* getPIsotherm(H,T)     --> renvoie la pression en fonction de H en suivant l'isotherme de T
+* getPIsotherm(H,T,P)   --> renvoie la pression en fonction de H en suivant l'isotherme de T
+                            dans le cas ou H < HSatliquide, la valeur de P prendra P !
 
 ![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/Funct_Isotherm05.png)  
 
@@ -63,8 +67,6 @@ Principe de Calcul de P0 et H0;
 ```txt
     H0(T) = H0_Delta * (T-T0_Ref)/T0_Delta + H0_Ref
 ```     
-
-
 C'est information seront récupérées dans le fichier .txt de référence au Gaz !
 
 	#   IsoTherm_P0_Ref
@@ -91,6 +93,12 @@ La solution de l'équation **PIsotherm(H) = PRef** étant
     H = c * (Pa-PRef)^(1/n) + Ha
 
 ```     
+
+* getTGasInterIsobarIsotherm(PRef,H)    --> c'est l'intersection entre l'isotherme avec l'isobar 
+
+Pour cette fonction, il n'est pas possible de déduire la Température, car PA(T), TA(T), H0(T) dépendent déjà de la température.
+La seule solution, et de procéder par approximation, en fonction de getHGasInterIsobarIsotherm(PRef,T) 
+Nous allons balayer les températures de TA à Tmax par pas de 0,5 et trouver la température la plus proche correspondant à H courant
 
 # Class: liées à la Courbe de Saturation
 
