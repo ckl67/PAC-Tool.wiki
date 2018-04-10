@@ -42,7 +42,7 @@ Cette fonction pour **H> HSatGaz** est de la forme
 
 ![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/Funct_Isotherm01.png)  
 
-Pour une question de simplification, nous pendrons n = 4, et nous déterminerons c en fonction des caractéristiques du gaz !
+Pour une question de simplification, nous pendrons n = ISOTHERM_POWER (2,3,4) et nous déterminerons c en fonction des caractéristiques du gaz !
 
 ```txt
      fct =  -( 1/c * (H-Ha) )^4 + Pa;  

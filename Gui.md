@@ -23,6 +23,8 @@ L'objet ElDraw est défini par
   * La couleur
   * Les coordonnées
 
+Attention les coordonnées sont les coordonnées réelles, c'est à dire la valeur de H,P,T et non les coordonnées x,y en entier !
+
 ## EnthalpyElDraw
 
 EnthalpyElDraw correspond à l'objet à dessiner sur la figure enthalpie.   
@@ -38,6 +40,25 @@ L'objet EnthalpyElDraw est défini par
   * visible                     --> Est-ce que l'élément est visible
   * textDisplay                 --> Texte à afficher
   * textDisplayPositionAbove    --> Texte à afficher au dessus de l'élément 
+
+C'est aussi ici que nous faisons le relationnel entre 
+* Le nom de l'élément à dessiner : "enthElDrawObject" choisi parmi la liste "EloEnthalpyElDraw" (P1,P2,P3,...)
+et
+* Les points de mesures qui sont nécessaires pour déterminer l'élément à dessiner
+
+```txt
+Exemple:
+Pour l'élément à dessiner: enthElDrawObject = "P1"
+nous utilisons l'élément de mesure indexé: EloMeasurePoint.P1.id() 
+cad : lMeasurePoints.get(EloMeasurePoint.P1.id());
+```
+
+La méthode: getEloMeasurePoint(enthElDrawObject) permet de retourner l'index des points de l'énumération
+* EloMeasurePoint 
+pour l'élément à dessiner choisi parmi: 
+* EloEnthalpyElDraw
+
+
 
 ## Liste d'EnthalpyElDraw
 
