@@ -2,7 +2,8 @@
   <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
 </p>
 
-﻿# PAC-Tool
+# PAC-Tool
+
 Outil pour Pompe à Chaleur
 
 # Définition 
