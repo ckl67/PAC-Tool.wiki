@@ -1,6 +1,6 @@
 1. [[Pac-Tool|PT-Aide]]
-   1. [[Utilisation | PT-Utilisation]]
-   1. [[Log | PT-Log]]
+   1. [[Utilisation | PT_Utilisation]]
+   1. [[Log | PT_Log]]
 
 1. [[Installation et Outils|InstallTools]]
    1. [[Thermodynamique Références | ThermodynamicRef]]
