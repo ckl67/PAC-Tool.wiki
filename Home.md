@@ -3,8 +3,8 @@
    1. [[Utilisation | Pac-Tool-Utilisation]]
    1. [[Comment signaler un problème | Pac-Tool-Log]]
 
-1. [[Installation et Outils|InstallTools]]
-   1. [[Thermodynamique Références | ThermodynamicRef]]
+1. [[Codage|DevSoft]]
+   1. [[Installation et Outils|InstallTools]]
    1. [[Introduction au Java | JavaHelp]]
       1. [[Quelques règles pour les Classes Java |DevRules]]
    1. [[Utilisation de Git |GitHelp]]
@@ -16,3 +16,6 @@
       1. [[Les Résultats de Mesure|ClassMeasureResult]]
       1. [[Interface Utilisateur|Gui]]
    1. [[Divers | Divers]]
+
+1. [[Autre|Misk]]
+   1. [[Thermodynamique Références | ThermodynamicRef]]
