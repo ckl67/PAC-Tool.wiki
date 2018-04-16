@@ -1,0 +1,1 @@
+Cette rubrique donne les principales règles pour participer au développement
