@@ -6,7 +6,7 @@
 1. [[Installation et Outils|InstallTools]]
    1. [[Thermodynamique Références | ThermodynamicRef]]
    1. [[Introduction au Java | JavaHelp]]
-      1. [[Quelques règles pour les Classes Java |ClassRules]]
+      1. [[Quelques règles pour les Classes Java |DevRules]]
    1. [[Utilisation de Git |GitHelp]]
    1. [[PAC-Tool Dev | Dev_PacTool]]
    1. Les classes
