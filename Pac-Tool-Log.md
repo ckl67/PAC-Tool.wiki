@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
+
 # Détection d'un BUG
 
 Dans le cas ou vous avez découvert un problème, il est important de remonter ce problème à la communauté des développeurs afin de pouvoir procéder à la correction.  
@@ -29,3 +33,7 @@ Ajouter le fichier "Pac-Tool.log"
 L'ajout de fichier Log, ou images se fait très facilement à travers des copié - collé
 
 Un exemple peut être trouvé: https://github.com/ckl67/PAC-Tool/issues/3
+
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
