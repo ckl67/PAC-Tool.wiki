@@ -4,7 +4,7 @@
    1. [[Comment signaler un problème | Pac-Tool-Log]]
 
 1. [[Codage|DevSoft]]
-   1. [[Installation et Outils|InstallTools]]
+   1. [[Installation et Outils|Chaîne de Développement]]
    1. [[Introduction au Java | JavaHelp]]
       1. [[Quelques règles pour les Classes Java |DevRules]]
    1. [[Utilisation de Git |GitHelp]]
