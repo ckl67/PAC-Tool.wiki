@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
+
 # Introduction
 
 Le Résultat de mesure, une combinaison mathématique des différents points de mesure 
@@ -38,7 +42,7 @@ Dans les méthodes, nous utiliserons le terme "objet" pour récupérer une infor
 
 L'énumération des Points de Mesures est basée sur les différents points de mesure
 
-![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/MeasureResults.png)
+![PAC](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/MeasurePoints01.png)
 
 * T1-T8 --> Surchauffe Interne (Données Compresseur)
 * T2-T1 --> Compression
@@ -60,3 +64,7 @@ L'énumération des Points de Mesures est basée sur les différents points de m
 
 *(Exception à la règle par rapport au préfixe, ici nous utilisons "T" pour "Translation" )*
 Afin d'ouvrir le programme "PAC-Tool" à d'autres langues, la traduction ainsi que la description de tous ces points de Mesures, est faite dans le Package **"translation"**, à travers une énumération *(Liste valeur possible pour la traduction)*
+
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
