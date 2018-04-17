@@ -2,14 +2,6 @@
   <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
 </p>
 
-# PAC-Tool
-
-Outil pour Pompe à Chaleur
-
-# Définition 
-Outil qui permet de vérifier les données constructeur (COP) et de calculer le COP de votre pompe à chaleur à partir de vos mesures.  
-*(Programme écrit en Java)*
-
 # Chaîne de Développement
 La chaîne d'outil pour le développement est la suivante:  
 *Je donne ci-dessous l'ordre dans lequel je conseille de procéder à l'installation de la chaîne de développement.*
