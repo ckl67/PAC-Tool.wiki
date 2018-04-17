@@ -17,6 +17,7 @@ Cette classe se base sur les classes liées à la Courbe de Saturation
   * TSat
   * HSat
   * SatCurve
+  * IsoTherm
 
 ## Méthodes 
 
