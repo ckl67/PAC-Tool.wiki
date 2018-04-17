@@ -1,8 +1,4 @@
-# PAC-TOOL
-
-## Icones
-
-[Icones ](http://icones.pro/avance-parametres-avances-reglages-configuration-image-png.html)
+Règles à appliquer pour les Logs
 
 ## Log
 
@@ -12,27 +8,26 @@ Les Logs vers un fichier seront réalisés à travers la programmation, en Java.
 La raison principale, est que cela va nous permettre de définir plus facilement l'endroit ou le fichier Log sera stocké.  
 D'autres part, une des premières fonctions consistera à effacer tous les Logs qui vont vers la sortie "console"  
 Le logger est basé sur Log4j2.  
-La programmation est un peu délicate, et je donne toutes les explications au niveau du code sois
+La programmation est un peu délicate, et je donne toutes les explications au niveau du code cad:
 * LoggerWin.java
 * JUnitLog.java
 
 ### Régle de codage en Java
 
 Afin de pouvoir tracer facilement les BUGs, la règle à appliquer est la suivante.  
-Le Logger, fera référence à la fonction dans laquelle nous loguons  
+* Le Logger, fera référence à la fonction dans laquelle nous souhaitons procéder aux Logs
 Exemple:  
 
 ``` Java
 logger.error("(getTSatFromHLiquid):: Out of range ");
 ```
-
 ### Principe
 
 L'approche est la suivante:  
 Nous utilisons le fichier .xml, pour configurer le niveau de Log qui sera envoyé à la console.  
 Ceci afin de permettre le debug de l'application lors du Développement.
 En mode utilisation de Pac-Tool, les Logs ne devront pas être envoyés vers la console mais dans un fichier.  
-Pour se faire, nous ne tenons pas compte ***(du moins pas dans un premier temps)*** de la granularité des Logs au niveau des Packages.  
+Pour se faire, nous ne tenons pas compte _(du moins pas dans un premier temps)_ de la granularité des Logs au niveau des Packages.  
 Ce qui signifie, que lors de l'exécution de Pac-Tool, tous les Logs vers la console seront désactivés.  
 Puis nous créons au niveau du code Java, un FileAppender()  
 Le Logger (root) par défaut ne servira que pour envoyer les logs vers un fichier.  
@@ -52,17 +47,8 @@ Pendant la phase de codage nous travaillons uniquement avec: "log4j2.xml"
 			<AppenderRef ref="Console" level="DEBUG" />
 		</Logger>
 
-		<Logger name="mpoints" level="ALL" additivity="false">
-			<AppenderRef ref="Console" level="DEBUG" />
-		</Logger>
-
-		<Logger name="pac" level="ALL" additivity="false">
-			<AppenderRef ref="Console" level="DEBUG" />
-		</Logger>
-
-		<Logger name="refrigerant" level="ALL" additivity="false">
-			<AppenderRef ref="Console" level="DEBUG" />
-		</Logger>
+		............
+		............
 
 	</Loggers>
 ```
@@ -135,7 +121,7 @@ Au niveau de pac-tool, les Logs seront générés soit sur la base du fichier .x
 
 ### Important 2
 
-La partie deuxième importante à retenir est la suivante.
+La deuxième partie importante à retenir est la suivante.
 
 ```txt
 The approach is quite difficult because we have to consider following structure
