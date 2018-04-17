@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
+
 # GUI
 
 Nous donnons ici la démarche pour créer l'Interface utilisateur
@@ -124,3 +128,7 @@ Par contre, il est important que le content soit en : "text/html"
 Sinon cela ne marche pas
 
 D'autres part, il est important de rafraîchir le projet sous éclipse, afin que les modifications apportés au fichier .htlm soit bien pris en compte au niveau du test !
+
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
