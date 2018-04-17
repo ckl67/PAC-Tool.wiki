@@ -5,7 +5,7 @@
 
 1. [[Codage|DevSoft]]
    1. [[Installation et Outils|Chaîne de Développement]]
-   1. [[Introduction au Java | JavaHelp]]
+   1. [[Introduction au Java | Java Help]]
       1. [[Quelques règles pour les Classes Java |DevRules]]
    1. [[Utilisation de Git |GitHelp]]
    1. [[PAC-Tool Dev | Dev_PacTool]]
