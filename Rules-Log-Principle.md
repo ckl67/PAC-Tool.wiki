@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
+
+# Règles
+
 Règles à appliquer pour les Logs
 
 ## Log
@@ -153,3 +159,6 @@ The approach is quite difficult because we have to consider following structure
 					- Level -- ALL
 ```
 
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
