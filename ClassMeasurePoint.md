@@ -1,4 +1,8 @@
-﻿# Introduction
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
+
+# Introduction
 
 Le "Point de mesure" **P(.)** représente la mesure effectuée par l'opérateur.  
 Dans l'idéal, il devrait être possible de mesurer toutes les caractéristiques de ce point de mesure.  
@@ -117,3 +121,6 @@ On peut considérer que c'est la méthode de PAC-TOOL la plus importante !
 
 [Principe sur le diagramme Enthalpique](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/ThermodynamicTeaching/Ressource-Le-Diagramme-Enthalpique.pdf)
 
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
