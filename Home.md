@@ -8,7 +8,7 @@
    1. [[Introduction au Java | Java Help]]
    1. [[Règles pour les Log |Rules Log Principle]]
    1. [[Utilisation de Git |GitHelp]]
-   1. [[PAC-Tool Dev | Dev_PacTool]]
+   1. [[PAC-Tool Astuces et Aides | Astuces et Aides]]
    1. Les classes
       1. [[PAC|ClassPAC]]
       1. [[Refrigerant|ClassRefrigerant]]
