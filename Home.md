@@ -9,7 +9,7 @@
    1. [[Règles pour les Log |Rules Log Principle]]
    1. [[Utilisation de Git |GitHelp]]
    1. [[PAC-Tool Astuces et Aides | Astuces et Aides]]
-   1. Les classes
+   1. [[PAC-Tool Classes | Classes]]
       1. [[PAC|ClassPAC]]
       1. [[Refrigerant|ClassRefrigerant]]
       1. [[Les points de Mesure|ClassMeasurePoint]]
