@@ -1,4 +1,8 @@
-﻿# Class: Refrigerant
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
+
+# Class: Refrigerant
 
 ## Introduction 
 
@@ -187,3 +191,7 @@ Pour info: *Java assumes the UTF8 don't have a BOM so if the BOM is present it w
 Signe **(moins) - **:
 Lors de la copie, dans beaucoup de cas, le signe - (moins) est remplacé par le signe – *(caractères spécifiques â€“ = x96)*
 Il suffit de repasser en mode "ANSI" et de remplacer (– *(qui est un peu plus long en ANSI)*) en (-) puis de revenir en mode "UTF-8"  
+
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
