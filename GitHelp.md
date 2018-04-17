@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
+
 ﻿# Travailler avec Git
 
 Source : https://openclassrooms.com/courses/gerez-vos-codes-source-avec-git
@@ -206,3 +210,7 @@ Il est possible de donner un alias à un commit précis pour le référencer sou
 C’est utile par exemple pour dire « À tel commit correspond la version 1.3 de mon projet ». 
 Cela permettra à d’autres personnes de repérer la version 1.3 plus facilement. 
 C’est justement le rôle des tags.	
+
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
