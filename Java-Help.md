@@ -1,9 +1,13 @@
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
+
 # Java
 
-Introduction
+Quelques références de litérature pour une Introduction au Java
 
-[Java User Guide ](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/Java_Books/JavaUserGuide.pdf)
-[Thinking in Java ](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/Java_Books/ThinkingInJava.pdf)
+* [Java User Guide ](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/Java_Books/JavaUserGuide.pdf)
+* [Thinking in Java ](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/Java_Books/ThinkingInJava.pdf)
 
 # Aide Mémoire
 
@@ -12,7 +16,6 @@ La variable ne peut plus être modifiée après son initialisation, et doit obli
 Utile pour déclarer un Constante
 
 	private final int id_Density_Liquid = 3;
-
 
 ## Variable static
 Les variables d'instance sont des variables propres à un objet. 
@@ -65,3 +68,7 @@ PAC-Toolx86exe
 # Installation 
 Nous allons en fait utiliser inno pour packager tout cela de telle sorte qu'au final, on se retrouve avec executable qui
 va installer tous les répertoires
+
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
