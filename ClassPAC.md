@@ -2,7 +2,7 @@
   <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
 </p>
 
-﻿# La Classe PAC
+# La Classe PAC
 
 Aperçu des différents objets faisant partis de la PAC 
 
