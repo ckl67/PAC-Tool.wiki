@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
+
 ﻿# La Classe PAC
 
 Aperçu des différents objets faisant partis de la PAC 
@@ -21,3 +25,7 @@ Fluides
 * refrigerant --> [[Refrigerant|ClassRefrigerant]]
 * coolantDistr --> Coolant()
 * coolantSrc --> Coolant()
+
+<p align="center">
+  <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
+</p>
