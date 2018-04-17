@@ -53,21 +53,6 @@ Trouvé à travers les variables d'environnement de Windows
 Attention par contre, le fichier .jar à besoin du répertoire ressources, qui dans le programme java a été spécifié en relative
 		this.fileNameTP = "./ressources/R22/P2T_R22.txt";
 
-		
-# Launch4j
-Launch4j est un logiciel qui permet de créer des lanceurs .exe pour vos applications Java.
-Il va permettre de dire à .java ou se trouve le jre.
-Mais comme pour le .jar il faut spécifier les répertoires
-\jrex86
-\jrex64
-\ressources
-\log
-PAC-Toolx64.exe
-PAC-Toolx86exe
-
-# Installation 
-Nous allons en fait utiliser inno pour packager tout cela de telle sorte qu'au final, on se retrouve avec executable qui
-va installer tous les répertoires
 
 <p align="center">
   <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
