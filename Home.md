@@ -16,5 +16,5 @@
       1. [[Les Résultats de Mesure|ClassMeasureResult]]
       1. [[Interface Utilisateur|Gui]]
 
-1. [[Autre|Misk]]
+1. [[Autre|Autre]]
    1. [[Thermodynamique Références | ThermodynamicRef]]
