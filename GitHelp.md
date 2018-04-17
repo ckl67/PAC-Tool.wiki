@@ -2,12 +2,12 @@
   <a href="https://github.com/ckl67/PAC-Tool/wiki">Sommaire</a> 
 </p>
 
-﻿# Travailler avec Git
-
-Source : https://openclassrooms.com/courses/gerez-vos-codes-source-avec-git
+# Travailler avec Git
 
 Pour commencer à travailler avec Git, vous clonez un dépôt existant, 
-C’est-à-dire que vous récupérez tout l’historique des changements d’un projet pour pouvoir travailler dessus
+C’est-à-dire que vous récupérez tout l’historique des changements d’un projet pour pouvoir travailler dessus  
+_[Source](https://openclassrooms.com/courses/gerez-vos-codes-source-avec-git)_
+
 
 ##  Cloner le dépôt PAC-Tool
 L’adresse du dépôt est : https://github.com/ckl67/PAC-Tool.git
