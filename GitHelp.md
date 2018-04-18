@@ -115,6 +115,9 @@ Vous pouvez envoyer vos commits sur le serveur qui sert de point de rencontre en
 ## Travailler avec des branches
 
 Les branches font partie du cœur même de Git et constituent un de ses principaux atouts. 
+
+![Branche](https://raw.githubusercontent.com/ckl67/PAC-Tool/master/blob/img/github_branche.png)
+
 C’est un moyen de travailler en parallèle sur d’autres fonctionnalités. 
 C’est comme si vous aviez quelque part une « copie » du code source du site qui vous permet de tester vos idées les plus 
 folles et de vérifier si elles fonctionnent avant de les intégrer au véritable code source de votre projet.
