@@ -12,12 +12,15 @@ Cette objet représente l'object : fluide frigorigène, qui est défini par, un
   * T: Température
   * H: L'Enthalpie  
 
-Cette classe se base sur les classes liées à la Courbe de Saturation
+Cette classe est construite autour d'une interface qui contient toutes les méthodes que doit respecter la classe réfrigérant.  
+Cette approche permet d'évoluer vers une autre approche de traitement tout en gardant le lien aux méthodes obligatoires
+La classe réfrigérant se base sur les classes liées à la Courbe de Saturation, Courbe Isotherme, Isobare.
   * PSat
   * TSat
   * HSat
   * SatCurve
   * IsoTherm
+  * IsoBarir
 
 ## Méthodes 
 
