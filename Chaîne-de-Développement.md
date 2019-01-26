@@ -19,7 +19,7 @@ Une fois cette opération faite, il faudra me contacter afin que je vous autoris
 Installation de [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html)  
 Choisir:   
 * Java Platform, Standard Edition
-* Version minimale: jre8u111
+* Version minimale: jdk-8u111
 * Utiliser JDK
 
 # SourceTree
